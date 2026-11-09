@@ -1,13 +1,13 @@
 - title: "A Prophecy of Red"
   genre: Choose Your Own Adventure
   author: Mustang
-  blurb: "A wood oracle warns Red of a great fire in Baltimore, and they must figure out whether to act."
+  blurb: "A wood oracle warns Red of a great fire in Baltimore. Help them save the city."
   front_cover: "red.png"
 
 - title: "A Tragedy of Blueberries, Blueberries, Blueberries"
   genre: Choose Your Own Point of View
   author: Mustang
-  blurb: "A tale of obsessive foraging, or of unrequited love? You decide which character to believe as you read their side-by-side stories."
+  blurb: "A T4T/T4B(lueberry) tale of fate or of unrequited love? You decide."
   front_cover: "blueberries.png"
 
 - title: "Guns Out"
@@ -24,13 +24,13 @@
 
 - title: "Crawling: An Invertebrate Perspective on Sex and Popular Music"
   genre: "Research/Theory"
-  blurb: "A pictorial essay on sexy cartoon mice in peril."
+  blurb: "A fan zine about an anomalous R&B single and centipede biology."
   author: The Arthropocene Collective
   front_cover: "crawling.png"
 
 - title: "On the Exceeding Sexiness of Cartoon Mice and Rats on Glue Trap Packaging"
   genre: "Research/Theory"
-  blurb: "A fan zine about an anomalous R&B single and centipede biology."
+  blurb: "A pictorial essay on sexy cartoon mice in peril."
   author: dirt
   front_cover: "glue_traps.png"
   cover_style: square
